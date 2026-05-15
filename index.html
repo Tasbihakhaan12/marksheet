@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Marksheet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container input-form">
+        <h1 class="heading-p">Board of Intermediate Education Karachi</h1>
+
+        <form class="main">
+            <div class="input-group">
+                <label for="Sname">Student Name</label>
+                <input type="text" placeholder="Enter Student name...." id="Sname">
+            </div>
+
+            <div class="input-group">
+                <label for="fname">Father Name</label>
+                <input type="text" placeholder="Enter Father name...." id="fname">
+            </div>
+
+            <div class="input-group">
+                <label for="Roll-no">Roll Number</label>
+                <input type="text" placeholder="Enter Roll no...." id="Roll-no">
+            </div>
+
+            <div class="input-group">
+                <label for="class">College Name</label>
+                <input type="text" placeholder="Enter College name...." id="class">
+            </div>
+        </form>
+
+        <h2 class="heading-p">Subject Marks</h2>
+
+        <form class="main">
+            <div class="input-group">
+                <label for="english">English Marks</label>
+                <input type="number" placeholder="Enter English marks" id="english">
+            </div>
+
+            <div class="input-group">
+                <label for="urdu">Urdu Marks</label>
+                <input type="number" placeholder="Enter Urdu marks" id="urdu">
+            </div>
+
+            <div class="input-group">
+                <label for="math">Math Marks</label>
+                <input type="number" placeholder="Enter Math marks" id="math">
+            </div>
+
+            <div class="input-group">
+                <label for="physics">Physics Marks</label>
+                <input type="number" placeholder="Enter Physics marks" id="physics">
+            </div>
+
+            <div class="input-group">
+                <label for="Islamic">Islamic Marks</label>
+                <input type="number" placeholder="Enter Islamic marks" id="Islamic">
+            </div>
+
+            <div class="input-group">
+                <label for="computer">Computer Marks</label>
+                <input type="number" placeholder="Enter Computer marks" id="computer">
+            </div>
+
+            <button type="button" onclick="grading()">Generate Marksheet</button>
+        </form>
+    </div>
+
+    <div class="output-section" style="display: none;">
+        <div class="output-container">
+            <div class="main-heading-p">
+                Board of Intermediate Education Karachi
+            </div>
+
+            <div>
+                <p><strong>Student Name:</strong> <span id="outputSname"></span></p>
+                <p><strong>Father Name:</strong> <span id="outputFname"></span></p>
+                <p><strong>Roll Number:</strong> <span id="outputRollno"></span></p>
+                <p><strong>College name:</strong> <span id="outputClass"></span></p>
+            </div>
+
+            <table>
+                <tr>
+                    <th>Subject</th>
+                    <th>Marks</th>
+                </tr>
+                <tr>
+                    <td>English</td>
+                    <td id="outputEnglish"></td>
+                </tr>
+                <tr>
+                    <td>Urdu</td>
+                    <td id="outputUrdu"></td>
+                </tr>
+                <tr>
+                    <td>Math</td>
+                    <td id="outputMath"></td>
+                </tr>
+                <tr>
+                    <td>Physics</td>
+                    <td id="outputPhysics"></td>
+                </tr>
+                <tr>
+                    <td>Islamic</td>
+                    <td id="outputIslamic"></td>
+                </tr>
+                <tr>
+                    <td>Computer</td>
+                    <td id="outputComputer"></td>
+                </tr>
+            </table>
+
+            <p><strong>Total Marks:</strong> <span id="outputTotal"></span></p>
+            <p><strong>Percentage:</strong> <span id="outputPercentage"></span>%</p>
+            <p><strong>Grade:</strong> <span id="outputGrade" class="grade"></span></p>
+
+            <button onclick="printMarksheet()">Print Marksheet</button>
+        </div>
+    </div>
+    <script src="./app.js"></script>
+    
+</body>
+</html>
